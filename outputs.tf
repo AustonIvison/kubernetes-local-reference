@@ -1,6 +1,6 @@
 output "cluster_name" {
   description = "The name of the created cluster"
-  value       = kind_cluster.default.name
+  value       = var.cluster_name
 }
 
 output "kubeconfig_path" {
@@ -10,5 +10,5 @@ output "kubeconfig_path" {
 
 output "cluster_endpoint" {
   description = "The endpoint for the Kubernetes API"
-  value       = kind_cluster.default.endpoint
+  value       = "Check 'kubectl cluster-info' for the endpoint"
 }
