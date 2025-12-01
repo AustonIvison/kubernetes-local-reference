@@ -3,8 +3,8 @@ terraform {
 
   required_providers {
     kind = {
-      source  = "tehcy/kind"
-      version = ">= 0.0.16"
+      source  = "kyma-incubator/kind"
+      version = ">= 0.0.11"
     }
     kubernetes = {
       source  = "hashicorp/kubernetes"
