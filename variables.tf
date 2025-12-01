@@ -7,13 +7,13 @@ variable "cluster_name" {
 variable "node_image" {
   description = "The Docker image for the Kind nodes (determines K8s version)"
   type        = string
-  default     = "kindest/node:v1.31.0"
+  default     = "kindest/node:v1.32.0"
 }
 
 variable "worker_node_count" {
   description = "Number of worker nodes to provision"
   type        = number
-  default     = 1
+  default     = 3
 }
 
 variable "kubeconfig_path" {
