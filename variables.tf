@@ -7,7 +7,7 @@ variable "cluster_name" {
 variable "node_image" {
   description = "The Docker image for the Kind nodes (determines K8s version)"
   type        = string
-  default     = "kindest/node:v1.32.0"
+  default     = "kindest/node:v1.34.0"
 }
 
 variable "worker_node_count" {
